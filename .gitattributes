@@ -1,0 +1,6 @@
+# Preserve exact bytes for pinned sources, tests, lockfiles and manifests.
+*.py -text
+*.lock -text
+*.json -text
+*.ps1 -text
+*.md text eol=lf
